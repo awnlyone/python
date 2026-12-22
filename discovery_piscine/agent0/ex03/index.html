@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom — Front Page</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .editions-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .edition-label {
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #888;
+            margin-bottom: 0.5rem;
+        }
+        @media (max-width: 768px) {
+            .editions-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+
+    <div class="editions-grid">
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date-serious"></span>
+            </div>
+            <p class="edition-label">Serious Edition</p>
+            <div class="article-body">
+                            <p>Controller Climb: Reaching Grandmaster 1 in Marvel Rivals with a Stick</p>
+            <br>
+            <p>I never imagined a controller could survive the mouse‑and‑keyboard jungle of PC Marvel Rivals, yet here I am, Grandmaster 1. The climb was a test of persistence more than anything, and my favorite hero, Scarlet Witch, turned every match into a lesson in patience.</p>
+            <br>
+            <p>From day one I was the odd one out, fighting against a sea of keyboard users while my analog sticks fought for relevance. The learning curve was steep, but the thrill of holding my own kept me plugging in night after night.</p>
+            <br>
+            <p>Scarlet Witch became my weapon of choice, but her ultimate was a moving target. I missed it more often than I’d like to admit, and each failure felt like a personal affront to the rank I was chasing. The frustration was real, but it also forced me to examine every nuance of my setup.</p>
+            <br>
+            <p>A simple tweak to my controller sensitivity finally broke the deadlock. After countless attempts, I landed a perfect ultimate, secured a decisive win, and watched the Grandmaster 1 badge lock in. It took a long time, but the grind proved that a controller can compete at the highest level.</p>
+            <br>
+            <p>My friend, who has watched my climb, summed it up with a single line: "you are flopping".</p>
+            </div>
+        </article>
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Satirical Section</span>
+                <span class="article-date" id="article-date-satirical"></span>
+            </div>
+            <p class="edition-label">Satirical Edition</p>
+            <div class="article-body">
+                            <p>Controller Crusader Ascends to Grandmaster 1 in a Mouse‑Dominated Arena</p>
+            <br>
+            <p>I have achieved Grandmaster 1 in Marvel Rivals while wielding a controller in PC lobbies, a venue where the overwhelming majority of competitors rely on mouse and keyboard. The accomplishment is presented here with the gravitas it ostensibly deserves.</p>
+            <br>
+            <p>The milestone was reached despite the statistical improbability of a controller‑user thriving in an environment optimized for a different input method. My ascent was recorded in the official rankings, confirming that the competitive hierarchy now includes at least one non‑keyboard participant at its apex.</p>
+            <br>
+            <p>My primary selection throughout this campaign was Scarlet Witch, whose ultimate ability proved to be the singular obstacle to consistent success. Repeated attempts to land the ultimate failed, yet on one occasion I succeeded, securing a decisive victory that contributed to my overall progression.</p>
+            <br>
+            <p>In response to the persistent failures, I adjusted my controller sensitivity settings and continued to compete without interruption. After an extended period of dedication, I finally secured Grandmaster 1 status. As my friend succinctly observed, “you are flopping”.</p>
+            </div>
+        </article>
+
+    </div>
+
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const opts = { weekday: "long", year: "numeric", month: "long", day: "numeric" };
+        const dateStr = new Date().toLocaleDateString("en-GB", opts);
+        document.getElementById("article-date-serious").textContent   = dateStr;
+        document.getElementById("article-date-satirical").textContent = dateStr;
+    </script>
+
+</body>
+</html>

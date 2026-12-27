@@ -1,0 +1,62 @@
+/* Dashboard styles for Agentic 4x0 - Make It Yours */
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+    --ink:      #14211f;
+    --ink-soft: #52625f;
+    --bg:       #eef2f0;
+    --card:     #ffffff;
+    --rule:     #cfd9d5;
+    --deep:     #0e3b37;
+    --accent:   #f2b632;
+    --font:     "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+    --mono:     Consolas, "Cascadia Mono", Menlo, monospace;
+}
+
+body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font);
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+
+/* Header */
+.site-header { background: var(--deep); color: #fff; padding: 56px 0 48px; }
+.kicker { color: var(--accent); font-weight: 600; }
+.your-name { font-size: clamp(2.2rem, 6vw, 3.6rem); line-height: 1.1; font-weight: 700; letter-spacing: -0.02em; margin: 4px 0 12px; }
+.tagline { font-size: 1.15rem; color: #d5e3df; max-width: 36em; }
+
+/* Sections */
+main { display: grid; gap: 56px; padding-top: 40px !important; padding-bottom: 64px !important; }
+.section-title { font-size: 1.5rem; margin-bottom: 20px; }
+
+/* Tools */
+.tools-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; align-items: start; }
+.tool-card { background: var(--card); border: 1px solid var(--rule); border-radius: 10px; padding: 24px; }
+.tool-name { font-size: 1.25rem; }
+.tool-description { color: var(--ink-soft); margin: 4px 0 14px; }
+.tool-command { font-family: var(--mono); font-size: 0.875rem; background: var(--deep); color: #fff; display: inline-block; padding: 4px 10px; border-radius: 5px; }
+.tool-output { border-top: 1px solid var(--rule); margin-top: 20px; padding-top: 18px; overflow-wrap: anywhere; }
+.tool-output p { margin-bottom: 10px; }
+.tool-output p:last-child { margin-bottom: 0; }
+.empty-state { color: var(--ink-soft); }
+
+/* SKILLS.md collection */
+.skills-grid { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.skill { background: var(--card); border: 1px solid var(--rule); border-radius: 10px; padding: 18px 20px; }
+.skill.mine { background: #fff6dd; border-color: #e6c878; }
+.skill-source { font-family: var(--mono); font-size: 0.8rem; color: var(--ink-soft); }
+.skill-name { font-size: 1.05rem; margin: 2px 0 4px; }
+.skill-text { font-size: 0.95rem; color: var(--ink-soft); }
+
+/* Footer */
+.site-footer { border-top: 1px solid var(--rule); padding: 20px 0; font-size: 0.875rem; color: var(--ink-soft); }
+
+@media (max-width: 800px) {
+    .tools-grid, .skills-grid { grid-template-columns: minmax(0, 1fr); }
+    .site-header { padding: 40px 0 32px; }
+}
